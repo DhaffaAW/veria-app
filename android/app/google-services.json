@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "879053873581",
+    "project_id": "veria-app-6d7b7",
+    "storage_bucket": "veria-app-6d7b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879053873581:android:6e511f5c56e3942a834124",
+        "android_client_info": {
+          "package_name": "com.veria.veria"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879053873581-7svt06hbl9vevhl66l3mthss0ruf6a25.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.veria.veria",
+            "certificate_hash": "1f773e29d8103ec46fbfad78e1610fe63e0acdd8"
+          }
+        },
+        {
+          "client_id": "879053873581-p6kp3308c6412oahsbjbfo0jqkg45edt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9Sok01xLrbX2RpFPdIwFfIxtzI-IsNos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879053873581-p6kp3308c6412oahsbjbfo0jqkg45edt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

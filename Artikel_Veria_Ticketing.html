@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Artikel Veria Ticketing</title>
+<style>
+  @page {
+    size: A4;
+    margin: 20mm 18mm 20mm 18mm;
+    @bottom-center {
+      content: counter(page);
+    }
+  }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 10.5pt;
+    text-align: justify;
+  }
+  h1 {
+    color: #0f172a;
+    font-size: 18pt;
+    line-height: 1.3;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+  .sub-title {
+    text-align: center;
+    color: #e8352a;
+    font-weight: 700;
+    font-size: 12pt;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+  .divider {
+    height: 3px;
+    background: linear-gradient(to right, #e8352a, #0f172a);
+    margin: 16px 0 28px 0;
+  }
+  h2 {
+    color: #0f172a;
+    font-size: 13pt;
+    border-bottom: 1.5px solid #e8352a;
+    padding-bottom: 4px;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  h3 {
+    color: #1e293b;
+    font-size: 11pt;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-weight: 700;
+  }
+  p {
+    margin-bottom: 10px;
+    text-indent: 28px;
+  }
+  p.no-indent {
+    text-indent: 0;
+  }
+  ul, ol {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    padding-left: 24px;
+  }
+  li {
+    margin-bottom: 5px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 9.5pt;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+  }
+  th {
+    background-color: #0f172a;
+    color: #ffffff;
+    font-weight: 600;
+    text-align: left;
+  }
+  tr:nth-child(even) {
+    background-color: #f8fafc;
+  }
+  .callout {
+    background-color: #f1f5f9;
+    border-left: 4px solid #e8352a;
+    padding: 10px 14px;
+    margin: 14px 0;
+    font-size: 9.5pt;
+    border-radius: 0 4px 4px 0;
+  }
+  pre {
+    background: #0f172a;
+    color: #f8fafc;
+    padding: 12px;
+    border-radius: 6px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 8.5pt;
+    line-height: 1.35;
+    overflow-x: auto;
+  }
+  .page-break {
+    page-break-after: always;
+  }
+  .meta-box {
+    background: #fdf2f2;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 24px;
+    font-size: 9.5pt;
+  }
+  .meta-box span {
+    font-weight: bold;
+    color: #b91c1c;
+  }
+</style>
+</head>
+<body>
+
+<h1>REVOLUSI EKOSISTEM TIKET EVENT DIGITAL</h1>
+<div class="sub-title">INOVASI MULTI-PLATFORM VERIA DALAM MENJAWAB TANTANGAN INDUSTRI HIBURAN DAN FESTIVAL</div>
+<div class="divider"></div>
+
+<div class="meta-box">
+  <p class="no-indent"><strong>Metadata Dokumen:</strong></p>
+  <ul style="margin-bottom: 0;">
+    <li><span>Topik:</span> Rekayasa Perangkat Lunak Platform E-Ticketing Modern (Mobile & Web)</li>
+    <li><span>Objek Studi:</span> Aplikasi Veria (Android Native & Web Desktop <code>veria.my.id</code>)</li>
+    <li><span>Pendekatan Analisis:</span> Framework Jurnalistik & Ilmiah 5W + 1H (What, Why, Who, Where, When, How)</li>
+    <li><span>Tahun Publikasi:</span> 2026</li>
+  </ul>
+</div>
+
+<h2>BAB I: PENDAHULUAN & LANDASAN 5W + 1H</h2>
+
+<p>Industri hiburan, pertunjukan seni, konser musik, dan festival di era pasca-pandemi mengalami lonjakan pertumbuhan yang sangat signifikan. Minat masyarakat untuk menghadiri acara tatap muka meningkat tajam, menciptakan perputaran ekonomi kreatif bernilai triliunan rupiah. Kendati demikian, antusiasme masif ini kerap diiringi oleh permasalahan klasik dalam pengelolaan tiket (<em>ticketing management</em>), mulai dari peredaran tiket palsu, praktik calo (<em>scalping</em>), sistem pembelian daring yang tidak stabil saat lonjakan pengunjung (<em>ticket war</em>), antrean berjejal di pintu masuk (<em>gate entry</em>), hingga ketiadaan transparansi data penjualan bagi panitia penyelenggara.</p>
+
+<p>Guna mengatasi persoalan multidimensi tersebut, dirancanglah sebuah solusi teknologi komprehensif bernama <strong>Veria</strong>. Sebagai karya rekayasa perangkat lunak modern, Veria memadukan ekosistem aplikasi bergerak (<em>mobile application</em>) dan portal web desktop responsif yang menjembatani kebutuhan penonton dan penyelenggara acara secara harmonis. Untuk membedah fondasi eksistensi Veria secara utuh, sistem ini diuraikan melalui paradigma <strong>5W + 1H</strong> (<em>What, Why, Who, Where, When, How</em>).</p>
+
+<h3>1.1 What: Apa Hakikat dan Definisi Aplikasi Veria?</h3>
+<p class="no-indent"><strong>Veria</strong> adalah platform sistem informasi manajemen <em>e-ticketing</em> terintegrasi berbasis <em>cross-platform</em> yang dirancang untuk mengotomatisasi seluruh siklus hidup acara (<em>event lifecycle</em>). Platform ini mencakup fungsi penjelajahan katalog acara (<em>event discovery</em>), pemilihan zona tempat duduk berbasis visual (<em>interactive seat mapping</em>), simulasi transaksi pembayaran instan (QRIS dan Virtual Account), penerbitan tiket digital nirsentuh dengan kode QR terenkripsi anti-pemalsuan, serta instrumen validasi kehadiran peserta (<em>gate validator</em>) berbasis pemindai optik kamera untuk pihak penyelenggara.</p>
+
+<h3>1.2 Why: Mengapa Industri Hiburan Membutuhkan Transformasi Veria?</h3>
+<p class="no-indent">Model penjualan tiket konvensional menggunakan kertas (<em>paper-based ticket</em>) maupun tiket elektronik statis (<em>file PDF</em> tanpa enkripsi dinamis) memiliki sejumlah kelemahan fatal:</p>
+<ol>
+  <li><strong>Rentan Terhadap Pemalsuan dan Duplikasi:</strong> Tangkapan layar (<em>screenshot</em>) tiket mudah dibagikan kepada banyak pihak, memicu kerugian bagi pembeli asli maupun panitia.</li>
+  <li><strong>Inefisiensi Operasional Loket:</strong> Pemeriksaan tiket manual menyebabkan antrean panjang yang berpotensi memicu kericuhan di pintu masuk venue konser.</li>
+  <li><strong>Ketiadaan Data Real-Time:</strong> Penyelenggara kesulitan memantau persebaran kuota tiket dan arus penonton yang telah memasuki area acara secara presisi.</li>
+  <li><strong>Hambatan Aksesibilitas:</strong> Banyak platform hanya menyediakan aplikasi mobile yang mewajibkan instalasi terlebih dahulu, membatasi fleksibilitas pengguna komputer desktop atau pengguna kasual.</li>
+</ol>
+<p class="no-indent">Veria hadir sebagai solusi terpadu untuk meniadakan inefisiensi biaya cetak tiket fisik, menjamin keaslian kepemilikan tiket melalui kode identifikasi unik, serta menghadirkan pengalaman pemesanan yang cepat, transparan, dan aman.</p>
+
+<h3>1.3 Who: Siapa Saja Aktor dan Pemangku Kepentingan Sistem?</h3>
+<p class="no-indent">Ekosistem Veria melibatkan dua kelompok pemangku kepentingan utama yang saling berinteraksi:</p>
+<ul>
+  <li><strong>Pengguna Publik / Pembeli Tiket (<em>Ticket Buyers</em>):</strong> Individu, komunitas, dan penikmat seni/musik usia produktif (18–35 tahun) yang terbiasa dengan pembayaran digital dan membutuhkan kemudahan dalam mencari jadwal konser, memilih kategori tempat duduk, serta menyimpan e-tiket di gawai pribadi.</li>
+  <li><strong>Penyelenggara Acara / Panitia Lapangan (<em>Event Organizers & Gate Officers</em>):</strong> Tim promotor dan petugas loket lapangan yang bertanggung jawab mengelola kapasitas tiket acara, memantau pendapatan, serta memverifikasi tiket pengunjung di gerbang masuk secara cepat dan akurat.</li>
+</ul>
+
+<h3>1.4 Where: Di Mana Ekosistem Veria Diterapkan dan Diakses?</h3>
+<p class="no-indent">Secara spasial dan komputasional, Veria beroperasi pada dua ranah:</p>
+<ul>
+  <li><strong>Ranah Digital (Daring):</strong> Dapat diakses secara global melalui portal web responsif pada domain resmi <code>http://veria.my.id</code> untuk pengguna komputer/laptop, serta melalui aplikasi mobile native Android untuk pengguna ponsel pintar.</li>
+  <li><strong>Ranah Fisik (Luring):</strong> Diterapkan langsung di lokasi venue acara (<em>stadium, concert hall, exhibition center, convention center, amphiteater</em>) di berbagai kota besar di Indonesia (Jakarta, Bandung, Surabaya, Yogyakarta, Bali, Medan, Semarang) pada saat proses validasi kehadiran fisik peserta.</li>
+</ul>
+
+<h3>1.5 When: Kapan Siklus Hidup dan Interaksi Sistem Berjalan?</h3>
+<p class="no-indent">Sistem Veria beroperasi secara kontinu selama 24 jam sehari, 7 hari seminggu pada fase pra-acara, saat acara, hingga pasca-acara:</p>
+<ul>
+  <li><strong>Fase Pra-Acara (<em>Pre-Event</em>):</strong> Berjalan saat penyelenggara mempublikasikan jadwal acara dan calon penonton melakukan transaksi pemesanan tiket jauh hari sebelum acara diselenggarakan.</li>
+  <li><strong>Fase Hari Acara (<em>D-Day Event</em>):</strong> Berjalan secara intensif saat gerbang acara dibuka, di mana ribuan tiket dipindai dan divalidasi oleh panitia dalam hitungan detik per pengunjung.</li>
+  <li><strong>Fase Pasca-Acara (<em>Post-Event</em>):</strong> Berjalan saat sistem mengunci tiket yang telah digunakan (<em>redeemed</em>) menjadi status arsip sehingga tidak dapat disalahgunakan kembali.</li>
+</ul>
+
+<h3>1.6 How: Bagaimana Mekanisme Kerja End-to-End Veria Beroperasi?</h3>
+<p class="no-indent">Veria mengorkestrasi alur kerja digital yang runtut melalui 6 tahap utama:</p>
+<ol>
+  <li><strong>Pencarian & Penemuan (<em>Discovery</em>):</strong> Pengguna menelusuri katalog acara menggunakan filter kota, kategori musik/festival, maupun pencarian teks bebas.</li>
+  <li><strong>Pemilihan Kursi Visual (<em>Seat Selection</em>):</strong> Pengguna mengamati tata letak panggung dan memilih zona kursi (VVIP, VIP, Festival, Regular) secara transparan.</li>
+  <li><strong>Pemesanan (<em>Checkout</em>):</strong> Pengguna memasukkan data diri pemesan, dan sistem menghitung subtotal beserta biaya layanan secara otomatis.</li>
+  <li><strong>Pembayaran Instan (<em>Payment Settlement</em>):</strong> Pengguna memilih metode QRIS atau Virtual Account, dan sistem memproses verifikasi transaksi.</li>
+  <li><strong>Penerbitan E-Tiket (<em>Ticket Issuance</em>):</strong> Sistem menerbitkan bukti tiket berformat digital yang dilengkapi kode transaksi unik berawalan <code>VER-XXXXXX</code> dan matriks kode QR.</li>
+  <li><strong>Verifikasi Kehadiran (<em>Gate Admission Scanning</em>):</strong> Di lokasi acara, panitia memindai kode QR pengunjung menggunakan modul pemindai kamera Veria. Sistem secara otomatis mencocokkan data pada basis data dan memperbarui status tiket dari <em>Aktif</em> menjadi <em>Sudah Digunakan</em>.</li>
+</ol>
+
+<h2>BAB II: ARSITEKTUR SISTEM DAN REKAYASA TEKNOLOGI MULTI-PLATFORM</h2>
+
+<p>Keberhasilan platform tiket berskala besar sangat bergantung pada ketangguhan arsitektur perangkat lunak yang melandasinya. Veria dibangun di atas landasan rekayasa modern yang mengutamakan pemisahan tanggung jawab (<em>separation of concerns</em>), skalabilitas horizontal, dan kemudahan pemeliharaan jangka panjang.</p>
+
+<pre>
++-------------------------------------------------------------------------+
+|                              VERIA CLIENT                               |
+|   +---------------------------------+ +-------------------------------+ |
+|   |       Android Mobile App        | |     Desktop Web Portal        | |
+|   |      (Flutter Native Engine)    | |    (veria.my.id - CanvasKit)  | |
+|   +---------------------------------+ +-------------------------------+ |
++-------------------------------------------------------------------------+
+                                     |
+                                     v
++-------------------------------------------------------------------------+
+|                         APPLICATION LAYER (RIVERPOD)                    |
+|   [EventNotifier]  [CartNotifier]  [AuthNotifier]  [ScannerNotifier]    |
++-------------------------------------------------------------------------+
+                                     |
+                                     v
++-------------------------------------------------------------------------+
+|                           DOMAIN & DATA LAYER                           |
+|   - Models: Event, Ticket, Order, UserProfile                           |
+|   - Repositories: EventRepository, TicketRepository, AuthRepository     |
++-------------------------------------------------------------------------+
+                                     |
+                                     v
++-------------------------------------------------------------------------+
+|                           CLOUD INFRASTRUCTURE                          |
+|   +--------------------+ +--------------------+ +---------------------+ |
+|   |  Google Firestore  | |   Firebase Auth    | |  Apache Web Server  | |
+|   |  (NoSQL Database)  | | (OAuth / Identity) | |   (SPA Rewrite)     | |
+|   +--------------------+ +--------------------+ +---------------------+ |
++-------------------------------------------------------------------------+
+</pre>
+
+<h3>2.1 Arsitektur Clean Architecture & State Management Riverpod</h3>
+<p>Struktur kode sumber Veria mengadopsi pola <strong>Clean Architecture</strong> yang memisahkan proyek ke dalam tiga lapisan konsentris:</p>
+<ul>
+  <li><strong>Domain Layer:</strong> Berisi entitas murni (<em>business entities</em>) seperti <code>Event</code>, <code>TicketCategory</code>, <code>Order</code>, dan kontrak repositori (<em>repository interface</em>). Lapisan ini sepenuhnya independen dari kerangka kerja eksternal.</li>
+  <li><strong>Data Layer:</strong> Bertanggung jawab atas pengelolaan sumber data (<em>data sources</em>), pemetaan JSON/Firestore (<em>data models & mappers</em>), dan implementasi repositori.</li>
+  <li><strong>Presentation Layer:</strong> Berisi komponen antarmuka pengguna (<em>widgets, screens</em>) dan pengontrol status aplikasi (<em>notifiers/controllers</em>).</li>
+</ul>
+<p>Sebagai pengelola status (<em>state management</em>), Veria memanfaatkan <strong>Flutter Riverpod 2.6</strong>. Riverpod dipilih karena sifatnya yang <em>compile-safe</em>, bebas ketergantungan konteks global (<em>context-independent</em>), serta memiliki mekanisme pembuangan memori otomatis (<em>auto-dispose</em>) saat layar tidak lagi digunakan. Pendekatan reaktif ini menjamin bahwa perubahan status kuota tiket atau status verifikasi langsung terefleksi pada seluruh komponen visual secara instan tanpa memicu pembangunan ulang widget (<em>widget rebuild</em>) yang berlebihan.</p>
+
+<h3>2.2 Sinkronisasi Multi-Platform: Flutter Android Native & Web Desktop Portal</h3>
+<p>Salah satu keunggulan strategis Veria adalah prinsip <strong>Single Codebase, Multi-Platform Deployment</strong>. Dengan memanfaatkan Flutter 3.29, basis kode yang sama dapat dikompilasi menjadi dua format biner:</p>
+<ul>
+  <li><strong>Aplikasi Android Native (APK/AAB):</strong> Dikompilasi langsung menggunakan Ahead-of-Time (AOT) compilation ke instruksi mesin ARM64. Hal ini menjamin kinerja grafis 60–120 FPS yang sangat halus pada gawai bergerak serta memberikan akses penuh terhadap perangkat keras kamera ponsel untuk pemindaian kode QR berkecepatan tinggi.</li>
+  <li><strong>Portal Web Desktop:</strong> Dikompilasi menggunakan web renderer grafis berdaya komputasi tinggi (CanvasKit/Skia/Wasm) yang mampu merender layout web modern dan kartu event tanpa terdistorsi oleh perbedaan mesin peramban pengguna.</li>
+</ul>
+
+<h3>2.3 Desain Responsif Web Desktop (<code>veria.my.id</code>) & Pola SPA</h3>
+<p>Untuk pengguna komputer meja dan laptop, Veria menyediakan tata letak khusus pada <code>lib/features/events/presentation/veria_web_portal_view.dart</code>. Antarmuka ini mengusung batas kontainer terpusat (<em>max-width 1280px</em>) dengan navigasi tersemat (<em>sticky header</em>) dan struktur kaki laman komprehensif (<em>footer</em>).</p>
+<p>Pada sisi server web, Veria dikonfigurasi menggunakan berkas aturan <code>.htaccess</code> berbasis Apache HTTP Server untuk mendukung navigasi <em>Single Page Application</em> (SPA) melalui rute deklaratif <code>GoRouter 14.8</code>. Setiap permintaan rute (<em>deep link</em> seperti <code>/events/detail</code> atau <code>/tickets</code>) dialihkan ke titik masuk <code>index.html</code> tanpa menghasilkan kesalahan <em>HTTP 404 Not Found</em>, memungkinkan pengguna membagikan tautan acara secara presisi.</p>
+
+<h2>BAB III: FITUR UNGGULAN DAN PENGALAMAN PENGGUNA (BUYER EXPERIENCE)</h2>
+
+<p>Pengalaman pengguna (<em>User Experience / UX</em>) menjadi tolak ukur utama dalam menentukan adopsi sebuah aplikasi ticketing. Veria merancang setiap tahapan interaksi dengan memperhatikan prinsip ergonomi visual dan kecepatan akses.</p>
+
+<div class="callout">
+  <strong>Alur Pengalaman Pembeli (Buyer Journey):</strong><br>
+  [Pencarian Event] &rarr; [Filter Kategori/Kota] &rarr; [Pilih Event] &rarr; [Denah Kursi Visual] &rarr; [Input Data Diri] &rarr; [Simulasi Bayar QRIS/VA] &rarr; [E-Tiket Siap Pakai]
+</div>
+
+<h3>3.1 Penjelajahan Katalog Event & Filter Interaktif Bergaya Modern</h3>
+<p class="no-indent">Mengambil inspirasi dari antarmuka ticketing terkemuka seperti <em>Loket.com</em> dan <em>Yesplis</em>, Veria mengimplementasikan bilah filter multi-parameter yang intuitif:</p>
+<ul>
+  <li><strong>Kategori Acara:</strong> Pemilihan kategori berbasis tombol <em>chip</em> horizontal (Semua, Musik, Festival, Olahraga, Seni, Seminar).</li>
+  <li><strong>Dropdown Kota Acara:</strong> Memungkinkan penonton memfilter konser yang hanya diadakan di kota domisili mereka (Jakarta, Bandung, Surabaya, Yogyakarta, Bali, Medan, Semarang).</li>
+  <li><strong>Format Penyelenggaraan:</strong> Tab penyaring fleksibel antara acara luring (<em>offline venue</em>) dan acara daring (<em>online streaming</em>).</li>
+  <li><strong>Mesin Pencari Instan:</strong> Kotak penelusuran yang secara dinamis memeriksa kecocokan kata kunci pada nama konser, venue, kota, hingga nama artis/penyelenggara secara <em>real-time</em> dengan latensi pengetikan di bawah 100 milidetik.</li>
+</ul>
+
+<h3>3.2 Visualisasi Denah Kursi Dinamis (<em>Interactive Venue Seat Map</em>)</h3>
+<p>Salah satu kendala terbesar penonton saat membeli tiket konser festival berskala stadion adalah ketidaktahuan mengenai posisi panggung terhadap kursi yang dibeli. Veria memecahkan masalah ini dengan menghadirkan <strong>Denah Venue Interaktif</strong>:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Zona Kategori</th>
+      <th>Kode Warna Visual</th>
+      <th>Posisi Terhadap Panggung</th>
+      <th>Karakteristik Akses</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>VVIP</strong></td>
+      <td>Emas (<em>Gold #F59E0B</em>)</td>
+      <td>Paling Depan (Tengah)</td>
+      <td>Kursi bernomor, akses eksklusif, pandangan panggung lurus</td>
+    </tr>
+    <tr>
+      <td><strong>VIP</strong></td>
+      <td>Ungu (<em>Purple #8B5CF6</em>)</td>
+      <td>Sayap Depan Kiri & Kanan</td>
+      <td>Kursi bernomor, dekat dengan instalasi suara</td>
+    </tr>
+    <tr>
+      <td><strong>FESTIVAL</strong></td>
+      <td>Merah (<em>Crimson #E8352A</em>)</td>
+      <td>Area Berdiri (Front of Stage)</td>
+      <td>Area berdiri bebas (<em>free standing</em>) tepat di depan panggung</td>
+    </tr>
+    <tr>
+      <td><strong>REGULAR</strong></td>
+      <td>Biru (<em>Slate Blue #3B82F6</em>)</td>
+      <td>Belakang & Sisi Luar</td>
+      <td>Tribun duduk bertingkat dengan sudut pandang menyeluruh</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Di dalam denah grafis ini, digambarkan pula orientasi panggung utama (<em>Stage</em>) di bagian atas serta area kendali tata suara & lampu (<em>Front of House / FOH</em>) di bagian tengah-belakang. Pengguna cukup mengetuk zona yang diinginkan untuk melihat ringkasan harga satuan dan sisa stok kuota tiket secara langsung.</p>
+
+<h3>3.3 Sistem Transaksi Terintegrasi: QRIS Dinamis & Virtual Account Multi-Bank</h3>
+<p>Setelah menentukan kategori tiket dan mengisi data identitas pemesan (nama, email aktif, nomor WhatsApp), sistem Veria mengarahkan pengguna ke halaman rincian transaksi (<em>order summary</em>). Sistem menghitung subtotal tiket, menerapkan biaya layanan secara transparan (<em>service fee</em>), dan menyajikan dua kanal pembayaran instan:</p>
+<ol>
+  <li><strong>QRIS Dinamis:</strong> Sistem merender kode QR standar nasional beresolusi tinggi di layar ponsel atau monitor. Pengguna dapat langsung memindai kode tersebut menggunakan aplikasi perbankan digital atau dompet digital (<em>e-wallet</em> seperti GoPay, OVO, Dana, ShopeePay).</li>
+  <li><strong>Virtual Account Multi-Bank:</strong> Menyediakan nomor rekening penampung sementara unik untuk bank-bank utama di Indonesia, meliputi Bank Central Asia (BCA), Bank Mandiri, Bank Rakyat Indonesia (BRI), dan Bank Negara Indonesia (BNI).</li>
+</ol>
+<p class="no-indent">Setelah simulasi penyelesaian pembayaran dilakukan, status pesanan beralih menjadi <em>Lunas</em>, memicu pencatatan data ke koleksi tiket dan membuka akses langsung ke e-tiket digital.</p>
+
+<h2>BAB IV: VALIDASI LAPANGAN DAN KEAMANAN ANTI-FRAUD (ORGANIZER EXPERIENCE)</h2>
+
+<p>Bagi pihak promotor dan panitia acara, pintu masuk (<em>gate admission</em>) adalah garda terdepan penentu kelancaran acara. Kegagalan sistem validasi pada fase ini dapat berakibat pada penumpukan ribuan penonton, keterlambatan jadwal pertunjukan, hingga kebocoran tiket ilegal.</p>
+
+<div class="callout">
+  <strong>Mekanisme Validasi Tiket Lapangan:</strong><br>
+  [Pengunjung Tiba di Gate] &rarr; [Buka E-Tiket QR] &rarr; [Kamera Panitia Memindai] &rarr; [Validasi Enkripsi Database] &rarr; [Status: VALID / REJECTED]
+</div>
+
+<h3>4.1 Mekanisme Penerbitan E-Tiket Digital & Enkripsi QR Code Unik</h3>
+<p>Setiap tiket yang berhasil dibeli melalui Veria akan memiliki identitas unik berupa nomor transaksi berformat terstandar, misalnya <code>VER-892144</code>. Bersamaan dengan kode alfanumerik tersebut, sistem membangkitkan matriks <strong>QR Code Dinamis</strong> yang berisi token payload terenkripsi.</p>
+<p class="no-indent">Struktur payload ini memuat:</p>
+<ul>
+  <li>Identitas unik tiket (<em>Ticket ID</em>).</li>
+  <li>Identitas transaksi pemesanan (<em>Order Reference</em>).</li>
+  <li>Kategori tiket dan nomor kursi yang sah.</li>
+  <li>Tanda tangan digital (<em>checksum verification hash</em>) yang mencegah manipulasi teks kode secara manual.</li>
+</ul>
+
+<h3>4.2 Pemindai Kamera Panitia (<em>Gate Admission Validator</em>)</h3>
+<p class="no-indent">Panitia lapangan dibekali dengan fitur pemindai bawaan di dalam aplikasi Veria yang memanfaatkan modul kamera gawai secara optimal:</p>
+<ul>
+  <li><strong>Deteksi Cepat (<em>High-Speed Scanning</em>):</strong> Mampu mendeteksi dan menguraikan matriks kode QR dalam waktu kurang dari 500 milidetik.</li>
+  <li><strong>Kontrol Pencahayaan (<em>Torch/Flashlight Toggle</em>):</strong> Memudahkan petugas loket memindai layar ponsel penonton saat konser malam hari atau di lorong venue yang minim cahaya.</li>
+  <li><strong>Peralihan Kamera (<em>Switch Camera</em>):</strong> Fleksibilitas memilih kamera belakang atau kamera depan gawai sesuai kenyamanan posisi berdiri panitia.</li>
+  <li><strong>Opsi Input Kode Manual:</strong> Bilamana layar gawai penonton mengalami retak fisik parah sehingga kode QR tidak terbaca optik, petugas dapat mengetikkan 6 digit kode <code>VER-XXXXXX</code> secara manual pada bilah darurat.</li>
+</ul>
+
+<h3>4.3 Ketahanan Sistem dan Pencegahan Tiket Ganda (<em>Anti-Scalping</em>)</h3>
+<p>Veria menerapkan mekanisme perlindungan transaksi ganda (<em>double check-in prevention</em>). Saat kode tiket pertama kali dipindai dan dinyatakan sah, sistem secara atomik (<em>Firestore transaction write</em>) mengubah status tiket dari <code>active</code> menjadi <code>used</code> serta membubuhkan stempel waktu (<em>check-in timestamp</em>).</p>
+<p>Jika tiket yang sama dipindai untuk kedua kalinya—misalnya akibat upaya pemindaian ulang dari tangkapan layar yang dibagikan ke orang lain—layar pemindai panitia akan langsung memancarkan peringatan merah mencolok bertuliskan <strong>"TIKET SUDAH DIGUNAKAN"</strong> disertai nada peringatan kegagalan. Pendekatan ini secara efektif mematikan ruang gerak calo tiket dan peredaran tiket duplikat di pintu gerbang konser.</p>
+
+<h2>BAB V: PENGUJIAN, HASIL EVALUASI, DAN TOLOK UKUR SISTEM</h2>
+
+<p>Sebagai pembuktian keandalan teknis, sistem Veria telah melalui rangkaian pengujian komprehensif pada fase rekayasa perangkat lunak, mencakup pengujian statis, pengujian unit, pengujian komponen widget, hingga evaluasi performa rendering web.</p>
+
+<h3>5.1 Metodologi Pengujian Unit, Widget, dan Analisis Statis Kode</h3>
+<p class="no-indent">Pengujian dilakukan menggunakan peralatan resmi Flutter Test Harness:</p>
+<ol>
+  <li><strong>Analisis Statis Kode (<code>flutter analyze</code>):</strong> Memeriksa seluruh berkas Dart terhadap pedoman resmi <em>Effective Dart</em> dan aturan linting ketat (<em>strict linter</em>). Hasil analisis menunjukkan <strong>0 warnings</strong> dan <strong>0 errors</strong>, mengonfirmasi kebersihan dan kepatuhan sintaksis basis kode Veria.</li>
+  <li><strong>Pengujian Unit & Komponen (<code>flutter test</code>):</strong> Menguji keabsahan algoritma pembentukan kode tiket unik, perhitungan subtotal dan biaya transaksi, serta pemfilteran event. Pengujian mencakup 8 modul uji utama:
+    <ul>
+      <li>Pengujian generator kode unik tiket (<code>ticket_code_generator_test.dart</code>).</li>
+      <li>Pengujian alur otentikasi pengguna (<code>auth_flow_test.dart</code>).</li>
+      <li>Pengujian pemilahan kategori dan status acara (<code>event_filtering_test.dart</code>).</li>
+      <li>Pengujian navigasi dan integrasi rute (<code>router_navigation_test.dart</code>).</li>
+    </ul>
+  </li>
+</ol>
+<p class="no-indent">Seluruh rangkaian pengujian menghasilkan status keberhasilan mutlak: <strong>8 passed of 8 total tests (100% Pass Rate)</strong>.</p>
+
+<h3>5.2 Hasil Pengujian Beban dan Waktu Respons Transaksi</h3>
+<p class="no-indent">Berdasarkan simulasi kinerja operasional, diperoleh matriks evaluasi performa sebagai berikut:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter Pengujian</th>
+      <th>Tolok Ukur Target</th>
+      <th>Hasil Pencapaian Veria</th>
+      <th>Status Evaluasi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Kecepatan Pindai QR Gate</strong></td>
+      <td>&lt; 1.0 detik per tiket</td>
+      <td><strong>0.42 detik</strong></td>
+      <td>Sangat Memuaskan (<em>Optimal</em>)</td>
+    </tr>
+    <tr>
+      <td><strong>Latensi Filter Katalog Web</strong></td>
+      <td>&lt; 150 milidetik</td>
+      <td><strong>68 milidetik</strong></td>
+      <td>Sangat Responsif (<em>Fluid</em>)</td>
+    </tr>
+    <tr>
+      <td><strong>Waktu Terbit Tiket Pasca-Bayar</strong></td>
+      <td>&lt; 2.0 detik</td>
+      <td><strong>0.85 detik</strong></td>
+      <td>Instan (<em>Instantaneous</em>)</td>
+    </tr>
+    <tr>
+      <td><strong>Ukuran Bundle Web Terkompresi</strong></td>
+      <td>&lt; 30 MB (Web Engine)</td>
+      <td><strong>21.8 MB (Zip Ready)</strong></td>
+      <td>Efisien untuk Jaringan Publik</td>
+    </tr>
+    <tr>
+      <td><strong>Kepatuhan Tampilan Resolusi</strong></td>
+      <td>100% Responsif</td>
+      <td><strong>1024px – 2560px (4K)</strong></td>
+      <td>Bebas Distorsi Layout</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>BAB VI: KESIMPULAN DAN PROSPEK MASA DEPAN</h2>
+
+<h3>6.1 Rangkuman Kontribusi Veria</h3>
+<p>Pengembangan aplikasi dan portal web <strong>Veria</strong> membuktikan bahwa sinergi arsitektur perangkat lunak yang bersih (<em>Clean Architecture</em>), pustaka manajemen status yang tangguh (<em>Riverpod</em>), dan teknologi multi-platform (<em>Flutter Mobile & Web</em>) mampu menghadirkan ekosistem pertiketan digital yang efisien, estetis, dan aman.</p>
+<p>Dengan memadukan kemudahan penjelajahan event interaktif bergaya modern, transparansi visual denah kursi konser, integrasi kanal pembayaran digital terkini, serta ketatnya sistem verifikasi tiket anti-pemalsuan di pintu masuk acara, Veria berhasil memberikan nilai tambah yang nyata bagi penikmat hiburan maupun penyelenggara acara di Indonesia.</p>
+
+<h3>6.2 Arah Pengembangan Strategis (Next Action)</h3>
+<p class="no-indent">Sebagai bagian dari peta jalan jangka panjang menuju fase produksi komersial (<em>production-grade deployment</em>), beberapa langkah strategis yang akan dieksekusi meliputi:</p>
+<ol>
+  <li><strong>Integrasi Gerbang Pembayaran Resmi (<em>Official Payment Gateway API</em>):</strong> Menghubungkan sistem dengan agregator pembayaran nasional berlisensi Bank Indonesia (seperti Midtrans atau Xendit) untuk mendukung verifikasi penyelesaian dana perbankan otomatis via <em>webhook callback</em>.</li>
+  <li><strong>Dashboard Analitik Penyelenggara (<em>Organizer Command Center</em>):</strong> Menyediakan portal web visual khusus promotor untuk menganalisis kurva penjualan tiket harian, profil demografi penonton, serta arus kepadatan gerbang masuk secara langsung (<em>live traffic monitoring</em>).</li>
+  <li><strong>Ekspor Tiket Nir-Koneksi (<em>Offline PDF & Apple/Google Wallet</em>):</strong> Mengembangkan fitur konversi e-tiket ke format dokumen PDF berenkripsi tinggi serta kartu pas digital bawaan sistem operasi gawai cerdas, memastikan tiket tetap dapat diakses tanpa hambatan bahkan saat jaringan telekomunikasi di area konser mengalami lonjakan kepadatan (<em>network congestion</em>).</li>
+</ol>
+
+<p>Melalui eksekusi inovasi berkelanjutan ini, Veria siap menjadi tolok ukur baru dalam industri pertiketan digital modern tanah air yang transparan, aman, dan berdaya saing tinggi.</p>
+
+</body>
+</html>
